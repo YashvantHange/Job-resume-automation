@@ -1,0 +1,340 @@
+[
+    {
+        "job_title": "Principal Security Engineer",
+        "company_name": "Oracle",
+        "location": "Hyderabad, Telangana",
+        "job_description": "Description Seeking a highly skilled and proactive IT Applications & Database Security Operations Engineer to join our internal Security Operations team. This role focuses on the end-to-end security lifecycle of internal IT applications and databases, including full SDLC through deployment and ongoing management. The ideal candidate will have a strong foundation in secure coding practices, database management, identity and access management (IAM), and security monitoring. You will help ensure o…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [],
+            "clean_text": "Description Seeking a highly skilled and proactive IT Applications & Database Security Operations Engineer to join our internal Security Operations team. This role focuses on the end-to-end security lifecycle of internal IT applications and databases, including full SDLC through deployment and ongoing management. The ideal candidate will have a strong foundation in secure coding practices, database management, identity and access management (IAM), and security monitoring. You will help ensure o…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531401071?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Full-Stack Automation Software Engineer",
+        "company_name": "Eli Lilly and Company",
+        "location": "India",
+        "job_description": "At Lilly, we unite caring with discovery to make life better for people around the world. We are a global healthcare leader headquartered in Indianapolis, Indiana. Our employees around the world work to discover and bring life-changing medicines to those who need them, improve the understanding and management of disease, and give back to our communities through philanthropy and volunteerism. We give our best effort to our work, and we put people first. We’re looking for people who are determine…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [],
+            "clean_text": "At Lilly, we unite caring with discovery to make life better for people around the world. We are a global healthcare leader headquartered in Indianapolis, Indiana. Our employees around the world work to discover and bring life-changing medicines to those who need them, improve the understanding and management of disease, and give back to our communities through philanthropy and volunteerism. We give our best effort to our work, and we put people first. We’re looking for people who are determine…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531398977?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Staff Engineer, Physical Design Engineering",
+        "company_name": "Analog Devices",
+        "location": "India",
+        "job_description": "About Analog Devices Analog Devices, Inc. (NASDAQ: ADI ) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, and software technologies into solutions that help drive advancements in digitized factories, mobility, and digital healthcare, combat climate change, and reliably connect humans and the world. With revenue of more than $9 billion in FY24 and approximately 24,000 people globally, ADI …",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [
+                "git"
+            ],
+            "responsibilities": [],
+            "clean_text": "About Analog Devices Analog Devices, Inc. (NASDAQ: ADI ) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, and software technologies into solutions that help drive advancements in digitized factories, mobility, and digital healthcare, combat climate change, and reliably connect humans and the world. With revenue of more than $9 billion in FY24 and approximately 24,000 people globally, ADI …"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531397691?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Software Engineer - Splunk",
+        "company_name": "Vanderlande Industries",
+        "location": "N I B M, Pune",
+        "job_description": "Job Title Software Engineer - Splunk Job Description Mandatory skills: Splunk Development and Administration Secondary Skills: Python, Splunk architecture, Splunk Administration and Development, SPL, Splunk DB connect, Visual Studio (C#), BitBucket, Kafka, Devops tools. Primary Role & Responsibility: As a Software engineer, your daily work involves technically challenging applications and projects where your code makes a direct contribution to the further development and upkeep of our software …",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [
+                "python"
+            ],
+            "responsibilities": [
+                "Develop software components or features"
+            ],
+            "clean_text": "Job Title Software Engineer - Splunk Job Description Mandatory skills: Splunk Development and Administration Secondary Skills: Python, Splunk architecture, Splunk Administration and Development, SPL, Splunk DB connect, Visual Studio (C#), BitBucket, Kafka, Devops tools. Primary Role & Responsibility: As a Software engineer, your daily work involves technically challenging applications and projects where your code makes a direct contribution to the further development and upkeep of our software …"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531386428?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Web Development Intern - Python/Javascript",
+        "company_name": "Twin Health",
+        "location": "Chennai, Tamil Nadu",
+        "job_description": "Twin Health At Twin Health, we empower people to improve and prevent chronic metabolic diseases, like type 2 diabetes and obesity, with a new standard of care. Twin Health is the only company applying AI Digital Twin technology exclusively toward metabolic health. We start by building a dynamic model of each person’s metabolism — drawing on thousands of data points from CGMs, smartwatches, and meal logs — that maps their personal path to better health. Guided by a dedicated clinical care team, …",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [
+                "git"
+            ],
+            "responsibilities": [
+                "Build software components or features"
+            ],
+            "clean_text": "Twin Health At Twin Health, we empower people to improve and prevent chronic metabolic diseases, like type 2 diabetes and obesity, with a new standard of care. Twin Health is the only company applying AI Digital Twin technology exclusively toward metabolic health. We start by building a dynamic model of each person’s metabolism — drawing on thousands of data points from CGMs, smartwatches, and meal logs — that maps their personal path to better health. Guided by a dedicated clinical care team, …"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531378679?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Python Developer",
+        "company_name": "Virtusa",
+        "location": "India",
+        "job_description": "We're looking for a hands-on software engineer with deep Python experience to support various CoE use cases and tools. Must-Have Skills: • Minimum 7 years of real-world Python experience • Proven ability to build production-grade tools and scripts (testing, automation, dashboards, etc.) • Working experience with LangChain (2 years preferred) • Exposure to LangGraph (1 year preferred) is an added advantage • Comfortable working independently with GitLab, VSCode, and modern dev workflows",
+        "normalized_jd": {
+            "experience_required": 7,
+            "skills": [
+                "python",
+                "git"
+            ],
+            "responsibilities": [
+                "Build software components or features",
+                "Test software components or features"
+            ],
+            "clean_text": "We're looking for a hands-on software engineer with deep Python experience to support various CoE use cases and tools. Must-Have Skills: • Minimum 7 years of real-world Python experience • Proven ability to build production-grade tools and scripts (testing, automation, dashboards, etc.) • Working experience with LangChain (2 years preferred) • Exposure to LangGraph (1 year preferred) is an added advantage • Comfortable working independently with GitLab, VSCode, and modern dev workflows"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531374398?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Associate - Python Developer (Finance Platform Strategies)",
+        "company_name": "BlackRock",
+        "location": "India",
+        "job_description": "About this role Associate - Python Developer (Finance Platform Strategies) We are seeking a technologically adept Data Specialist with a robust Python background and financial acumen to join the Automation & AI team within Finance Platform Strategies (FPS). Our team champions the transformative integration of automation, including Robotic Process Automation (RPA), to streamline and accelerate financial processes, ensuring peak efficiency and workflow optimization. The Finance Platform Strategie…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [
+                "python"
+            ],
+            "responsibilities": [
+                "Develop software components or features"
+            ],
+            "clean_text": "About this role Associate - Python Developer (Finance Platform Strategies) We are seeking a technologically adept Data Specialist with a robust Python background and financial acumen to join the Automation & AI team within Finance Platform Strategies (FPS). Our team champions the transformative integration of automation, including Robotic Process Automation (RPA), to streamline and accelerate financial processes, ensuring peak efficiency and workflow optimization. The Finance Platform Strategie…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531370763?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Staff Engineer, Physical Design Engineering",
+        "company_name": "Analog Devices",
+        "location": "India",
+        "job_description": "About Analog Devices Analog Devices, Inc. (NASDAQ: ADI ) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, and software technologies into solutions that help drive advancements in digitized factories, mobility, and digital healthcare, combat climate change, and reliably connect humans and the world. With revenue of more than $9 billion in FY24 and approximately 24,000 people globally, ADI …",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [
+                "git"
+            ],
+            "responsibilities": [],
+            "clean_text": "About Analog Devices Analog Devices, Inc. (NASDAQ: ADI ) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, and software technologies into solutions that help drive advancements in digitized factories, mobility, and digital healthcare, combat climate change, and reliably connect humans and the world. With revenue of more than $9 billion in FY24 and approximately 24,000 people globally, ADI …"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531365114?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Alteryx & Python Developer",
+        "company_name": "BSR & Co",
+        "location": "Bangalore, Karnataka",
+        "job_description": "Description Alteryx & Python Developer Responsibilities Alteryx JD: Level: 2-4 Years (A-Con Level) Location: Preferably Pune or Bangalore. General: • Understand the requirements, design, develop and unit test the code • Take complete ownership of the requirements and deliver • Workflow should be properly unit tested before delivering • Create and maintain necessary artefacts • Participate in design and other team meetings • Cross train to avoid single point of failure Skills: • Expert level kno…",
+        "normalized_jd": {
+            "experience_required": 4,
+            "skills": [
+                "python"
+            ],
+            "responsibilities": [
+                "Develop software components or features",
+                "Design software components or features",
+                "Maintain software components or features",
+                "Test software components or features"
+            ],
+            "clean_text": "Description Alteryx & Python Developer Responsibilities Alteryx JD: Level: 2-4 Years (A-Con Level) Location: Preferably Pune or Bangalore. General: • Understand the requirements, design, develop and unit test the code • Take complete ownership of the requirements and deliver • Workflow should be properly unit tested before delivering • Create and maintain necessary artefacts • Participate in design and other team meetings • Cross train to avoid single point of failure Skills: • Expert level kno…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531341367?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Senior Consultant - Decision Intelligence (Data Science, AI)",
+        "company_name": "Kroll",
+        "location": "Delhi, India",
+        "job_description": "Description In a world of disruption and increasingly complex business challenges, our professionals bring truth into focus with the Kroll Lens. Our sharp analytical skills, paired with the latest technology, allow us to give our clients clarity—not just answers—in all areas of business. We embrace diverse backgrounds and global perspectives, and we cultivate diversity by respecting, including, and valuing one another. As part of One team, One Kroll , you’ll contribute to a supportive and colla…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [
+                "Test software components or features"
+            ],
+            "clean_text": "Description In a world of disruption and increasingly complex business challenges, our professionals bring truth into focus with the Kroll Lens. Our sharp analytical skills, paired with the latest technology, allow us to give our clients clarity—not just answers—in all areas of business. We embrace diverse backgrounds and global perspectives, and we cultivate diversity by respecting, including, and valuing one another. As part of One team, One Kroll , you’ll contribute to a supportive and colla…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531338866?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Principal Consultant - Agentic AI Developer",
+        "company_name": "Genpact",
+        "location": "Hyderabad, Telangana",
+        "job_description": "Ready to shape the future of work? At Genpact, we don’t just adapt to change—we drive it. AI and digital innovation are redefining industries, and we’re leading the charge. Genpact’s AI Gigafactory, our industry-first accelerator, is an example of how we’re scaling advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. From large-scale models to agentic AI, our breakthrough solutions tackle companies’ most complex challenges. If you thrive in…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [
+                "git"
+            ],
+            "responsibilities": [],
+            "clean_text": "Ready to shape the future of work? At Genpact, we don’t just adapt to change—we drive it. AI and digital innovation are redefining industries, and we’re leading the charge. Genpact’s AI Gigafactory, our industry-first accelerator, is an example of how we’re scaling advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. From large-scale models to agentic AI, our breakthrough solutions tackle companies’ most complex challenges. If you thrive in…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531326804?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Product Owner",
+        "company_name": "Barclays",
+        "location": "India",
+        "job_description": "Job Description Purpose of the role To collaborate with product owners and other technical teams involved in the product development process and utilise their knowledge of the bank’s technologies to enact the vision defined in the product roadmap. Accountabilities Provision of subject matter expertise to support the collaboration between the product owner and the technical side of product development. Support the development and implementation of the product strategy and vision defined in the p…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [
+                "Develop software components or features",
+                "Implement software components or features"
+            ],
+            "clean_text": "Job Description Purpose of the role To collaborate with product owners and other technical teams involved in the product development process and utilise their knowledge of the bank’s technologies to enact the vision defined in the product roadmap. Accountabilities Provision of subject matter expertise to support the collaboration between the product owner and the technical side of product development. Support the development and implementation of the product strategy and vision defined in the p…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531321807?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "AI/ML Computational Science Sr Manager",
+        "company_name": "Accenture",
+        "location": "India",
+        "job_description": "Skill required: Tech for Operations - Artificial Intelligence (AI) Designation: AI/ML Computational Science Sr Manager Qualifications: Any Graduation Years of Experience: 16 to 25 years About Accenture Accenture is a global professional services company with leading capabilities in digital, cloud and security.Combining unmatched experience and specialized skills across more than 40 industries, we offer Strategy and Consulting, Technology and Operations services, and Accenture Song— all powered …",
+        "normalized_jd": {
+            "experience_required": 25,
+            "skills": [
+                "git"
+            ],
+            "responsibilities": [
+                "Design software components or features"
+            ],
+            "clean_text": "Skill required: Tech for Operations - Artificial Intelligence (AI) Designation: AI/ML Computational Science Sr Manager Qualifications: Any Graduation Years of Experience: 16 to 25 years About Accenture Accenture is a global professional services company with leading capabilities in digital, cloud and security.Combining unmatched experience and specialized skills across more than 40 industries, we offer Strategy and Consulting, Technology and Operations services, and Accenture Song— all powered …"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531320789?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Experienced Software Engineer Java / Python (Full Stack or Back End)",
+        "company_name": "JPMorganChase",
+        "location": "Hyderabad, Telangana",
+        "job_description": "Description Push the limits of what’s possible with us as an experienced member of our Software Engineering team. As an Experienced Software Engineer at JPMorganChase within the Global Technology team, you serve as member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. Depending on the team that you join, you could be developing mobile features that give our customers and clients more control over how they bank with us, st…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [
+                "Develop software components or features",
+                "Design software components or features"
+            ],
+            "clean_text": "Description Push the limits of what’s possible with us as an experienced member of our Software Engineering team. As an Experienced Software Engineer at JPMorganChase within the Global Technology team, you serve as member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. Depending on the team that you join, you could be developing mobile features that give our customers and clients more control over how they bank with us, st…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531311291?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Senior Project Lead",
+        "company_name": "HCL Technologies",
+        "location": "Bangalore, Karnataka",
+        "job_description": "About HCLTech HCLTech is a global technology company, spread across 60 countries, delivering industry-leading capabilities centered around digital, engineering, cloud and AI, powered by a broad portfolio of technology services and products. We work with clients across all major verticals, providing industry solutions for Financial Services, Manufacturing, Life Sciences and Healthcare, Technology and Services, Telecom and Media, Retail and CPG, and Public Services. We re powered by our people a …",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [
+                "git"
+            ],
+            "responsibilities": [],
+            "clean_text": "About HCLTech HCLTech is a global technology company, spread across 60 countries, delivering industry-leading capabilities centered around digital, engineering, cloud and AI, powered by a broad portfolio of technology services and products. We work with clients across all major verticals, providing industry solutions for Financial Services, Manufacturing, Life Sciences and Healthcare, Technology and Services, Telecom and Media, Retail and CPG, and Public Services. We re powered by our people a …"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531305447?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Development Engineer 4",
+        "company_name": "Comcast",
+        "location": "India",
+        "job_description": "Comcast brings together the best in media and technology. We drive innovation to create the world's best entertainment and online experiences. As a Fortune 50 leader, we set the pace in a variety of innovative and fascinating businesses and create career opportunities across a wide range of locations and disciplines. We are at the forefront of change and move at an amazing pace, thanks to our remarkable people, who bring cutting-edge products and services to life for millions of customers every…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [],
+            "clean_text": "Comcast brings together the best in media and technology. We drive innovation to create the world's best entertainment and online experiences. As a Fortune 50 leader, we set the pace in a variety of innovative and fascinating businesses and create career opportunities across a wide range of locations and disciplines. We are at the forefront of change and move at an amazing pace, thanks to our remarkable people, who bring cutting-edge products and services to life for millions of customers every…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531292004?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Senior Technical Consultant, Platform Engineering",
+        "company_name": "Ahead",
+        "location": "India",
+        "job_description": "Serving as a technical thought leader and SME for our ecosystem of partners, customers, and service providers in the realm of Modern Apps & Platform Engineering, the Senior Technical Consultant works as part of the consulting team to lead the development, design, implementation and engagement leader of client solutions. Senior Technical Consultants mentor and provide direction to engineers on a project by project basis and within the broader organization as it relates to internal initiatives an…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [
+                "Develop software components or features",
+                "Design software components or features",
+                "Implement software components or features"
+            ],
+            "clean_text": "Serving as a technical thought leader and SME for our ecosystem of partners, customers, and service providers in the realm of Modern Apps & Platform Engineering, the Senior Technical Consultant works as part of the consulting team to lead the development, design, implementation and engagement leader of client solutions. Senior Technical Consultants mentor and provide direction to engineers on a project by project basis and within the broader organization as it relates to internal initiatives an…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531290485?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Site Reliability Engineer",
+        "company_name": "Red Hat",
+        "location": "India",
+        "job_description": "About the Job We’re seeking an Site Reliability Engineer (SRE) with passion for maintaining highly reliable cloud-based services. In this role, you will support Red Hat’s software manufacturing services on our hybrid cloud infrastructure. You will partner with development, quality engineering and release engineering colleagues to support the health and well-being of the infrastructure hosting these services. Creating/Maintaining service monitoring, improving automation, upholding security best …",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [
+                "Develop software components or features",
+                "Maintain software components or features"
+            ],
+            "clean_text": "About the Job We’re seeking an Site Reliability Engineer (SRE) with passion for maintaining highly reliable cloud-based services. In this role, you will support Red Hat’s software manufacturing services on our hybrid cloud infrastructure. You will partner with development, quality engineering and release engineering colleagues to support the health and well-being of the infrastructure hosting these services. Creating/Maintaining service monitoring, improving automation, upholding security best …"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531275873?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Application Engineer - Developer",
+        "company_name": "Barclays",
+        "location": "India",
+        "job_description": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance. Cross-functional collaboration with product managers, d…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [
+                "Develop software components or features",
+                "Design software components or features",
+                "Maintain software components or features"
+            ],
+            "clean_text": "Job Description Purpose of the role To design, develop and improve software, utilising various engineering methodologies, that provides business, platform, and technology capabilities for our customers and colleagues. Accountabilities Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance. Cross-functional collaboration with product managers, d…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531274598?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    },
+    {
+        "job_title": "Senior Associate – Sustainability SDM – AI Developer",
+        "company_name": "PricewaterhouseCoopers",
+        "location": "India",
+        "job_description": "Industry/Sector Not Applicable Specialism Sustainability Management Level Senior Associate Job Description & Summary At PwC, our people in software and product innovation focus on developing cutting-edge software solutions and driving product innovation to meet the evolving needs of clients. These individuals combine technical experience with creative thinking to deliver innovative software products and solutions. Those in software engineering at PwC will focus on developing innovative software…",
+        "normalized_jd": {
+            "experience_required": null,
+            "skills": [],
+            "responsibilities": [
+                "Develop software components or features"
+            ],
+            "clean_text": "Industry/Sector Not Applicable Specialism Sustainability Management Level Senior Associate Job Description & Summary At PwC, our people in software and product innovation focus on developing cutting-edge software solutions and driving product innovation to meet the evolving needs of clients. These individuals combine technical experience with creative thinking to deliver innovative software products and solutions. Those in software engineering at PwC will focus on developing innovative software…"
+        },
+        "apply_url": "https://www.adzuna.in/details/5531263574?utm_medium=api&utm_source=6ca79067",
+        "company_url": null
+    }
+]
